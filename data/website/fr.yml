@@ -2,8 +2,42 @@ about:
   label: Collectif CAPS
 default:
 contents_reading_time:
-  seconds: 0
+  seconds: 10
   text: >-
     moins d'une minute
 contents:
+  - kind: block
+    template: call_to_action
+    title: >-
+      « Je ne trouve pas ce que je cherche », « J'ai un besoin spécifique  »
+    slug: >-
+      je-ne-trouve-pas-ce-que-je-cherche-j-ai-un-besoin-specifique
+    ranks:
+      base: 2
+      self: 2
+    html_class: "block-class-cta-blue"
+    top:
+      active: true
+      title: 
+        value: >-
+          « Je ne trouve pas ce que je cherche », « J'ai un besoin spécifique  »
+        heading: 2
+      description: >-
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    data:
+      layout: accent_background
+      text: >-
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      image:
+        id: "6ec93337-caf0-4026-9b39-eed7d97e8c93"
+
+
+      buttons:
+        - 
+          title: >-
+            Nous contacter
+
+          target_blank: false
+
+
 
