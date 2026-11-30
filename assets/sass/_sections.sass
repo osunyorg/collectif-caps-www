@@ -20,7 +20,6 @@
             padding-top: $spacing-6
         + .block-programs
             padding-top: var(--block-space-y)
-            padding-bottom: $spacing-6
 
         &--grid
             .programs-grid
@@ -54,6 +53,11 @@
                         background: $color-blue
                         color: var(--color-text)
                         transform: rotate(-25deg)
+
+        @include media-breakpoint-up(desktop)
+            .block-programs + .block-programs
+                padding-bottom: $spacing-6
+
     .footer-contents
         .block-call_to_action.block-class-cta-blue
             margin-top: calc(-1 * #{$spacing-5})
