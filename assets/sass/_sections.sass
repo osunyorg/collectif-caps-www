@@ -93,6 +93,7 @@
 .programs--list
     > li + li
         border-top: 4px dotted var(--color-text)
+
     .program
         .program-title
             @include icon(arrow-right-line, after)
@@ -129,6 +130,10 @@
                     opacity: 1
                 &::after
                     transform: rotate(-25deg)
+
+        @include media-breakpoint-down(desktop)
+            .program-title a
+                @include h3
 
 // taxonomies
 .taxonomies-list 
