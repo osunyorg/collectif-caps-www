@@ -49,7 +49,12 @@
 
     &.block-class-cta-blue
         --cta-background-color: #{$color-blue}
-        
+
+    .footer-contents &
+        @include in-page-with-or-without-sidebar
+            .block-title
+                @include h2
+            
     @include in-page-without-sidebar
         .block-title
             @include h2
