@@ -1,3 +1,8 @@
+.block
+    .block-title
+        a:hover::after
+            transform: rotate(-20deg)
+
 .block-call_to_action
     .top
         .block-title
@@ -18,13 +23,16 @@
             flex-direction: column
             a + a
                 @include icon(arrow-right-line, after)
-                @include hover-translate-icon
                 font-weight: bold
                 text-decoration: none
                 &::after
+                    display: inline-block
                     font-size: pxToRem(32)
-                    vertical-align: middle
                     margin-left: $spacing-1
+                    vertical-align: middle
+                    transition: transform 0.3s ease
+                &:hover::after
+                    transform: rotate(-20deg)
 
     + .block-call_to_action--accent_background
         margin-top: 0
