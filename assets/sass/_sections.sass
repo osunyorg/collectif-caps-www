@@ -122,6 +122,13 @@
     .footer-contents
         .block-call_to_action.block-class-cta-blue
             margin-top: calc(-1 * #{$spacing-5})
+
+    @include media-breakpoint-down(desktop)
+        .hero
+            margin-bottom: 0
+            figure
+                margin-bottom: var(--grid-gutter) !important
+
     @include media-breakpoint-up(desktop)
         .hero
             .hero-text
