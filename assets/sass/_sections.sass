@@ -70,6 +70,9 @@
                 background: var(--color-background)
                 padding: space(8)
                 transition: 0.3s ease border-color
+                article,
+                .category-content
+                    height: 100%
                 .category-content
                     align-items: flex-start
                     flex-direction: column
@@ -160,14 +163,20 @@
                 transform: rotate(-25deg)
 
 // programs
+body:not(.programs__section, .programs__page)
+    .footer-contents
+        .block-class-cta-programs
+            display: none
+
 .block-programs--list .programs,
 .programs--list
     > li + li
-        border-top: 4px dotted var(--color-text)
+        border-top: 4px dotted var(--color-text) !important
 
     .program
         .program-title
             @include icon(arrow-right-line, after)
+            align-items: center
             position: relative
             display: flex
             justify-content: space-between
